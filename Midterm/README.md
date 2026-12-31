@@ -57,12 +57,11 @@ I then compared four approaches on the same held-out test set:
   * **Neutral:** Precision `0.641`, Recall `0.440`, F1 `0.522`
   * **Positive:** Precision `0.811`, Recall `0.648`, F1 `0.720`
 
-### Confusion Matrix (Naive Bayes and Logistic Regression)
+### Confusion Matrix (Logistic Regression)
 
-![Logistic Regression Confusion Matrix]()<img width="1007" height="821" alt="LR Confusion Matrix" src="https://github.com/user-attachments/assets/8e9322dd-0b91-4244-8f62-aff30dc72a37" />
+<img width="1007" height="821" alt="LR Confusion Matrix" src="https://github.com/user-attachments/assets/8e9322dd-0b91-4244-8f62-aff30dc72a37" />
 
 
-)mg width="1007" height="821" alt="LR Confusion Matrix" src="https://github.com/user-attachments/assets/e8276dc8-0b18-4ad1-b2bc-7e6d66fd5523" 
 
 
 ---
