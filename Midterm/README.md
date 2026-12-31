@@ -59,8 +59,10 @@ I then compared four approaches on the same held-out test set:
 
 ### Confusion Matrix (Naive Bayes and Logistic Regression)
 
-![Logistic Regression Confusion Matrix](<img width="1007" height="821" alt="LR Confusion Matrix" src="https://github.com/user-attachments/assets/e8276dc8-0b18-4ad1-b2bc-7e6d66fd5523" />
-)
+![Logistic Regression Confusion Matrix]()<img width="1007" height="821" alt="LR Confusion Matrix" src="https://github.com/user-attachments/assets/8e9322dd-0b91-4244-8f62-aff30dc72a37" />
+
+
+)mg width="1007" height="821" alt="LR Confusion Matrix" src="https://github.com/user-attachments/assets/e8276dc8-0b18-4ad1-b2bc-7e6d66fd5523" 
 
 
 ---
@@ -77,5 +79,5 @@ I then compared four approaches on the same held-out test set:
 
 * **Keep emojis and punctuation cues:** Cleaning stripped emojis and exclamation marks, which carry strong sentiment on Twitter (especially for short or sarcastic tweets).
 * **Tune regularization and `min_df`:** Filtering out very rare words/bigrams before adding `ngram_range=(1, 2)` could capture useful negation pairs without exploding feature noise.
-* **Move beyond word counts (Week 3):** TF-IDF treats `"good"` and `"great"` as completely unrelated columns and ignores word order. Word embeddings or a lightweight transformer model would better handle synonyms, negation, and context.
+* **Move beyond word counts :** TF-IDF treats `"good"` and `"great"` as completely unrelated columns and ignores word order. Word embeddings or a lightweight transformer model would better handle synonyms, negation, and context.
 * **Cross-validation instead of tuning on the test set:** Trying many ideas and picking the best test score risks overfitting to one split; a validation set or k-fold CV would give more trustworthy results.
